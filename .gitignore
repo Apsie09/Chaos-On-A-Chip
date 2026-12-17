@@ -1,0 +1,21 @@
+# Vivado generated
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.gen/
+.Xil/
+*.jou
+*.log
+*.str
+*.backup.*
+*.xpr
+*.dcp
+webtalk*
+vivado*.zip
+
+# Course materials (not mine to redistribute)
+course_projects_examples.pdf
+PSDP_10_2025.docx
+ukazania_course_project.docx
